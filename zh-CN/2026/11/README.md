@@ -29,3 +29,4 @@
 202611261600|FaceCanyon|夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国 (© Jeff Foott/Minden)|灰金交织的峡谷|![](/zh-CN/2026/11/202611261600FaceCanyon.jpg)|
 202611271600|VltavaPrague|捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)|跨越时光的桥梁|![](/zh-CN/2026/11/202611271600VltavaPrague.jpg)|
 202611281600|SommaroyBridge|俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)|掠过海面|![](/zh-CN/2026/11/202611281600SommaroyBridge.jpg)|
+202611291600|QuiraingSkye|奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)|滑移中的斯凯岛|![](/zh-CN/2026/11/202611291600QuiraingSkye.jpg)|
