@@ -28,3 +28,4 @@
 202611252300|RFHilo|Rainbow Falls am Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)|Wo Regenbogen fallen|![](/de-DE/2026/11/202611252300RFHilo.jpg)|
 202611262300|FaceCanyon|Butte bei Sonnenuntergang, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden)|Streifen in Grau und Gold|![](/de-DE/2026/11/202611262300FaceCanyon.jpg)|
 202611272300|VltavaPrague|Altstadt und Moldau, Prag, Tschechien (© Lara_Uhryn/Getty Images)|Brücken in die Vergangenheit|![](/de-DE/2026/11/202611272300VltavaPrague.jpg)|
+202611282300|SommaroyBridge|Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images)|Brücken schlagen|![](/de-DE/2026/11/202611282300SommaroyBridge.jpg)|
