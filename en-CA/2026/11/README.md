@@ -29,3 +29,4 @@
 202611260500|RFHilo|Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)|Where rainbows fall|![](/en-CA/2026/11/202611260500RFHilo.jpg)|
 202611270500|FaceCanyon|Butte at sunset, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden)|Ribbons of grey and gold|![](/en-CA/2026/11/202611270500FaceCanyon.jpg)|
 202611280500|VltavaPrague|Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)|Bridges through time|![](/en-CA/2026/11/202611280500VltavaPrague.jpg)|
+202611290500|SommaroyBridge|Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)|Skimming the sea|![](/en-CA/2026/11/202611290500SommaroyBridge.jpg)|

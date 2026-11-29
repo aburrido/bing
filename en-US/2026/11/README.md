@@ -29,3 +29,4 @@
 202611260800|WildTom|Two wild tom turkeys (© davidsdodd/Getty Images)|Turkey twins|![](/en-US/2026/11/202611260800WildTom.jpg)|
 202611270800|FaceCanyon|Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)|Ribbons of gray and gold|![](/en-US/2026/11/202611270800FaceCanyon.jpg)|
 202611280800|VltavaPrague|Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)|Bridges through time|![](/en-US/2026/11/202611280800VltavaPrague.jpg)|
+202611290800|SommaroyBridge|Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)|Skimming the sea|![](/en-US/2026/11/202611290800SommaroyBridge.jpg)|
