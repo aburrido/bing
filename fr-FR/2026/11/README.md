@@ -29,3 +29,4 @@
 202611262300|FaceCanyon|Coucher du soleil sur Face Canyon, Lac Powell, Utah, États-Unis (© Jeff Foott/Minden)|Rubans gris et or|![](/fr-FR/2026/11/202611262300FaceCanyon.jpg)|
 202611272300|VltavaPrague|Vieille ville et rivière Vltava, Prague, Tchéquie (© Lara_Uhryn/Getty Images)|De pont en pont|![](/fr-FR/2026/11/202611272300VltavaPrague.jpg)|
 202611282300|SommaroyBridge|Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images)|Effleurant la mer|![](/fr-FR/2026/11/202611282300SommaroyBridge.jpg)|
+202611292300|QuiraingSkye|Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images)|Géologie en mouvement|![](/fr-FR/2026/11/202611292300QuiraingSkye.jpg)|
