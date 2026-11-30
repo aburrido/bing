@@ -30,3 +30,4 @@
 202611271830|VltavaPrague|Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)|Bridges through time|![](/en-IN/2026/11/202611271830VltavaPrague.jpg)|
 202611281830|SommaroyBridge|Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)|Skimming the sea|![](/en-IN/2026/11/202611281830SommaroyBridge.jpg)|
 202611291830|QuiraingSkye|The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)|Skye's sliding landscape|![](/en-IN/2026/11/202611291830QuiraingSkye.jpg)|
+202611301830|EmperorAntarctica|Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)|Home of the emperors|![](/en-IN/2026/11/202611301830EmperorAntarctica.jpg)|

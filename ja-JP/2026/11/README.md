@@ -30,3 +30,4 @@
 202611271500|VltavaPrague|旧市街とヴルタヴァ川、プラハ、チェコ (© Lara_Uhryn/Getty Images)|歴史をつなぐ橋|![](/ja-JP/2026/11/202611271500VltavaPrague.jpg)|
 202611281500|SommaroyBridge|上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)|海を渡る一本の橋|![](/ja-JP/2026/11/202611281500SommaroyBridge.jpg)|
 202611291500|QuiraingSkye|クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)|今も動き続ける大地|![](/ja-JP/2026/11/202611291500QuiraingSkye.jpg)|
+202611301500|EmperorAntarctica|コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)|氷の大地に暮らす皇帝たち|![](/ja-JP/2026/11/202611301500EmperorAntarctica.jpg)|

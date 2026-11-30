@@ -30,3 +30,4 @@
 202611271600|VltavaPrague|捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)|跨越时光的桥梁|![](/zh-CN/2026/11/202611271600VltavaPrague.jpg)|
 202611281600|SommaroyBridge|俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)|掠过海面|![](/zh-CN/2026/11/202611281600SommaroyBridge.jpg)|
 202611291600|QuiraingSkye|奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)|滑移中的斯凯岛|![](/zh-CN/2026/11/202611291600QuiraingSkye.jpg)|
+202611301600|EmperorAntarctica|帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)|帝企鹅的家园|![](/zh-CN/2026/11/202611301600EmperorAntarctica.jpg)|
