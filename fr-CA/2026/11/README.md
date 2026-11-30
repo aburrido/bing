@@ -30,3 +30,4 @@
 202611270500|FaceCanyon|Butte au coucher du soleil, Face Canyon, Lac Powell, Utah, États-Unis (© Jeff Foott/Minden)|Rubans de gris et d’or|![](/fr-CA/2026/11/202611270500FaceCanyon.jpg)|
 202611280500|VltavaPrague|Vieille Ville et rivière Vltava, Prague, Tchéquie (© Lara_Uhryn/Getty Images)|Des ponts qui traversent le temps|![](/fr-CA/2026/11/202611280500VltavaPrague.jpg)|
 202611290500|SommaroyBridge|Pont de Sommarøy vu du ciel, Tromsø, Norvège (© Roberto Moiola/Sysaworld/Getty Images)|Effleurer la mer|![](/fr-CA/2026/11/202611290500SommaroyBridge.jpg)|
+202611300500|QuiraingSkye|Le Quiraing, Trotternish, île de Skye, Écosse (© Matt Anderson Photography/Getty Images)|Le relief sculpté de Skye|![](/fr-CA/2026/11/202611300500QuiraingSkye.jpg)|
