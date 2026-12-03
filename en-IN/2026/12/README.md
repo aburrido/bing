@@ -2,3 +2,4 @@
 |--|--|--|--|--|
 202611301830|EmperorAntarctica|Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)|Home of the emperors|![](/en-IN/2026/12/202611301830EmperorAntarctica.jpg)|
 202612011830|ValettaSunrise|The historic city of Valletta, Malta (© RudyBalasko/Getty Images)|Dawn over Valletta|![](/en-IN/2026/12/202612011830ValettaSunrise.jpg)|
+202612021830|FicasBenghalensis|Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)|Rooted in history|![](/en-IN/2026/12/202612021830FicasBenghalensis.jpg)|
