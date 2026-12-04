@@ -3,3 +3,4 @@
 202611302300|EmperorAntarctica|Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library)|Le royaume des empereurs|![](/fr-FR/2026/12/202611302300EmperorAntarctica.jpg)|
 202612012300|ValettaSunrise|Cité historique de la Valette, Malte (© RudyBalasko/Getty Images)|L'aube sur La Valette|![](/fr-FR/2026/12/202612012300ValettaSunrise.jpg)|
 202612022300|FicasBenghalensis|Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)|Les racines de l’Histoire|![](/fr-FR/2026/12/202612022300FicasBenghalensis.jpg)|
+202612032300|CheetahLove|Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)|Un sprinter naturel|![](/fr-FR/2026/12/202612032300CheetahLove.jpg)|
