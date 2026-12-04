@@ -3,3 +3,4 @@
 202612010800|EmperorAntarctica|Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)|Home of the emperors|![](/en-US/2026/12/202612010800EmperorAntarctica.jpg)|
 202612020800|ValettaSunrise|The historic city of Valletta, Malta (© RudyBalasko/Getty Images)|Dawn over Valletta|![](/en-US/2026/12/202612020800ValettaSunrise.jpg)|
 202612030800|FicasBenghalensis|Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)|Rooted in history|![](/en-US/2026/12/202612030800FicasBenghalensis.jpg)|
+202612040800|CheetahLove|Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)|A lasting spot in the wild|![](/en-US/2026/12/202612040800CheetahLove.jpg)|

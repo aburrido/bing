@@ -4,3 +4,4 @@
 202612011600|ValettaSunrise|瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)|瓦莱塔的黎明|![](/zh-CN/2026/12/202612011600ValettaSunrise.jpg)|
 202612021600|FicasBenghalensis|拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)|扎根历史|![](/zh-CN/2026/12/202612021600FicasBenghalensis.jpg)|
 202612031600|CheetahLove|雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)|让野外的斑点身影长存|![](/zh-CN/2026/12/202612031600CheetahLove.jpg)|
+202612041600|SanibelMangroves|鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)|水岸边的生命|![](/zh-CN/2026/12/202612041600SanibelMangroves.jpg)|

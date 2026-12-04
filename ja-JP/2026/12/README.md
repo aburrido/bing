@@ -4,3 +4,4 @@
 202612011500|ValettaSunrise|歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)|朝日に染まるバレッタ|![](/ja-JP/2026/12/202612011500ValettaSunrise.jpg)|
 202612021500|FicasBenghalensis|アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)|歴史に根を張る木|![](/ja-JP/2026/12/202612021500FicasBenghalensis.jpg)|
 202612031500|CheetahLove|チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)|野生で生き続けるために|![](/ja-JP/2026/12/202612031500CheetahLove.jpg)|
+202612041500|SanibelMangroves|ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)|水辺に息づく命|![](/ja-JP/2026/12/202612041500SanibelMangroves.jpg)|
