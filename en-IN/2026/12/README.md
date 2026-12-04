@@ -4,3 +4,4 @@
 202612011830|ValettaSunrise|The historic city of Valletta, Malta (© RudyBalasko/Getty Images)|Dawn over Valletta|![](/en-IN/2026/12/202612011830ValettaSunrise.jpg)|
 202612021830|FicasBenghalensis|Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)|Rooted in history|![](/en-IN/2026/12/202612021830FicasBenghalensis.jpg)|
 202612031830|CheetahLove|Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)|A lasting spot in the wild|![](/en-IN/2026/12/202612031830CheetahLove.jpg)|
+202612041830|SanibelMangroves|Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)|Life along the water's edge|![](/en-IN/2026/12/202612041830SanibelMangroves.jpg)|
