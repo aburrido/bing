@@ -5,3 +5,4 @@
 202612021600|FicasBenghalensis|拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)|扎根历史|![](/zh-CN/2026/12/202612021600FicasBenghalensis.jpg)|
 202612031600|CheetahLove|雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)|让野外的斑点身影长存|![](/zh-CN/2026/12/202612031600CheetahLove.jpg)|
 202612041600|SanibelMangroves|鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)|水岸边的生命|![](/zh-CN/2026/12/202612041600SanibelMangroves.jpg)|
+202612051600|BlueDanube|俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)|童话般的全景|![](/zh-CN/2026/12/202612051600BlueDanube.jpg)|
