@@ -5,3 +5,4 @@
 202612022300|FicasBenghalensis|Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)|Les racines de l’Histoire|![](/fr-FR/2026/12/202612022300FicasBenghalensis.jpg)|
 202612032300|CheetahLove|Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)|Un sprinter naturel|![](/fr-FR/2026/12/202612032300CheetahLove.jpg)|
 202612042300|SanibelMangroves|Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)|Entre plage et mangrove|![](/fr-FR/2026/12/202612042300SanibelMangroves.jpg)|
+202612052300|BlueDanube|Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)|Millénaire d’une nation|![](/fr-FR/2026/12/202612052300BlueDanube.jpg)|

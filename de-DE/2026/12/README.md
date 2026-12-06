@@ -5,3 +5,4 @@
 202612022300|FicasBenghalensis|Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)|In der Geschichte verwurzelt|![](/de-DE/2026/12/202612022300FicasBenghalensis.jpg)|
 202612032300|CheetahLove|Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)|Schnell wie der Blitz|![](/de-DE/2026/12/202612032300CheetahLove.jpg)|
 202612042300|SanibelMangroves|Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)|Leben am Wasser|![](/de-DE/2026/12/202612042300SanibelMangroves.jpg)|
+202612052300|BlueDanube|Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)|Ein Panorama wie aus dem Bilderbuch|![](/de-DE/2026/12/202612052300BlueDanube.jpg)|
