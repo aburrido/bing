@@ -5,3 +5,4 @@
 202612030500|FicasBenghalensis|Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)|Rooted in history|![](/en-CA/2026/12/202612030500FicasBenghalensis.jpg)|
 202612040500|CheetahLove|Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)|A lasting spot in the wild|![](/en-CA/2026/12/202612040500CheetahLove.jpg)|
 202612050500|SanibelMangroves|Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)|Life along the water's edge|![](/en-CA/2026/12/202612050500SanibelMangroves.jpg)|
+202612060500|BlueDanube|Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)|Storybook panorama|![](/en-CA/2026/12/202612060500BlueDanube.jpg)|
