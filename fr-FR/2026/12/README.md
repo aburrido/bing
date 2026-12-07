@@ -6,3 +6,4 @@
 202612032300|CheetahLove|Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)|Un sprinter naturel|![](/fr-FR/2026/12/202612032300CheetahLove.jpg)|
 202612042300|SanibelMangroves|Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)|Entre plage et mangrove|![](/fr-FR/2026/12/202612042300SanibelMangroves.jpg)|
 202612052300|BlueDanube|Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)|Millénaire d’une nation|![](/fr-FR/2026/12/202612052300BlueDanube.jpg)|
+202612062300|BNPsunrise|Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)|Reflet de la beauté|![](/fr-FR/2026/12/202612062300BNPsunrise.jpg)|
