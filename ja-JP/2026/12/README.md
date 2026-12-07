@@ -7,3 +7,4 @@
 202612041500|SanibelMangroves|ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)|水辺に息づく命|![](/ja-JP/2026/12/202612041500SanibelMangroves.jpg)|
 202612051500|BlueDanube|ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)|おとぎ話のような絶景|![](/ja-JP/2026/12/202612051500BlueDanube.jpg)|
 202612061500|BNPsunrise|モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)|バンフが誇る絶景|![](/ja-JP/2026/12/202612061500BNPsunrise.jpg)|
+202612071500|LaplandTree|オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)|夜空に舞うオーロラ|![](/ja-JP/2026/12/202612071500LaplandTree.jpg)|

@@ -7,3 +7,4 @@
 202612042300|SanibelMangroves|Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)|Entre plage et mangrove|![](/fr-FR/2026/12/202612042300SanibelMangroves.jpg)|
 202612052300|BlueDanube|Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)|Millénaire d’une nation|![](/fr-FR/2026/12/202612052300BlueDanube.jpg)|
 202612062300|BNPsunrise|Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)|Reflet de la beauté|![](/fr-FR/2026/12/202612062300BNPsunrise.jpg)|
+202612072300|LaplandTree|Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)|Danse des aurores boréales|![](/fr-FR/2026/12/202612072300LaplandTree.jpg)|
