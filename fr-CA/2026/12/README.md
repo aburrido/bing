@@ -6,3 +6,4 @@
 202612040500|CheetahLove|Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)|Une empreinte dans la savane|![](/fr-CA/2026/12/202612040500CheetahLove.jpg)|
 202612050500|SanibelMangroves|Canal de mangrove de Bowman's Beach, île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)|La vie au bord de l’eau|![](/fr-CA/2026/12/202612050500SanibelMangroves.jpg)|
 202612060500|BlueDanube|Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)|Un décor de conte de fées|![](/fr-CA/2026/12/202612060500BlueDanube.jpg)|
+202612070500|BNPsunrise|Lac Moraine, parc national Banff, Canada (© sara_winter/Getty Images)|La beauté de Banff|![](/fr-CA/2026/12/202612070500BNPsunrise.jpg)|
