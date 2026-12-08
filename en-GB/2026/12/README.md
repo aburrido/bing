@@ -7,3 +7,4 @@
 202612050000|SanibelMangroves|Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)|Life along the water's edge|![](/en-GB/2026/12/202612050000SanibelMangroves.jpg)|
 202612060000|BlueDanube|Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)|Storybook panorama|![](/en-GB/2026/12/202612060000BlueDanube.jpg)|
 202612070000|BNPsunrise|Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)|Beauty in Banff|![](/en-GB/2026/12/202612070000BNPsunrise.jpg)|
+202612080000|LaplandTree|Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)|Dance of the Northern Lights|![](/en-GB/2026/12/202612080000LaplandTree.jpg)|
