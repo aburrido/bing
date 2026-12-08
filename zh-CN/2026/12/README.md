@@ -8,3 +8,4 @@
 202612051600|BlueDanube|俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)|童话般的全景|![](/zh-CN/2026/12/202612051600BlueDanube.jpg)|
 202612061600|DaxueY26|喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)|冬日的静谧雪境|![](/zh-CN/2026/12/202612061600DaxueY26.jpg)|
 202612071600|LaplandTree|北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)|北极光之舞|![](/zh-CN/2026/12/202612071600LaplandTree.jpg)|
+202612081600|TempleApollo|阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)|历史的金色光芒|![](/zh-CN/2026/12/202612081600TempleApollo.jpg)|
