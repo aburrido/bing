@@ -8,3 +8,4 @@
 202612052300|BlueDanube|Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)|Ein Panorama wie aus dem Bilderbuch|![](/de-DE/2026/12/202612052300BlueDanube.jpg)|
 202612062300|BNPsunrise|Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)|Strahlende Schönheit|![](/de-DE/2026/12/202612062300BNPsunrise.jpg)|
 202612072300|LaplandTree|Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)|Tanz der Nordlichter|![](/de-DE/2026/12/202612072300LaplandTree.jpg)|
+202612082300|TempleApollo|Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)|Im Glanz der Geschichte|![](/de-DE/2026/12/202612082300TempleApollo.jpg)|

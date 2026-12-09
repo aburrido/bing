@@ -8,3 +8,4 @@
 202612052300|BlueDanube|Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)|Millénaire d’une nation|![](/fr-FR/2026/12/202612052300BlueDanube.jpg)|
 202612062300|BNPsunrise|Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images)|Reflet de la beauté|![](/fr-FR/2026/12/202612062300BNPsunrise.jpg)|
 202612072300|LaplandTree|Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)|Danse des aurores boréales|![](/fr-FR/2026/12/202612072300LaplandTree.jpg)|
+202612082300|TempleApollo|Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)|Éclat doré de l’Histoire|![](/fr-FR/2026/12/202612082300TempleApollo.jpg)|
