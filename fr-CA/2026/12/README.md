@@ -9,3 +9,4 @@
 202612070500|BNPsunrise|Lac Moraine, parc national Banff, Canada (© sara_winter/Getty Images)|La beauté de Banff|![](/fr-CA/2026/12/202612070500BNPsunrise.jpg)|
 202612080500|LaplandTree|Forêt enneigée sous les aurores boréales, Levi, Laponie, Finlande (© Roberto Moiola/Getty Images)|Magie du ciel polaire|![](/fr-CA/2026/12/202612080500LaplandTree.jpg)|
 202612090500|TempleApollo|Temple d’Apollon à Sidé, Antalya, Türkiye (© ozgurdonmaz/Getty Images)|La lueur dorée de l’histoire|![](/fr-CA/2026/12/202612090500TempleApollo.jpg)|
+202612100500|CheshireDeer|Daims à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)|Le souffle de la nature|![](/fr-CA/2026/12/202612100500CheshireDeer.jpg)|

@@ -9,3 +9,4 @@
 202612062300|BNPsunrise|Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)|Strahlende Schönheit|![](/de-DE/2026/12/202612062300BNPsunrise.jpg)|
 202612072300|LaplandTree|Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)|Tanz der Nordlichter|![](/de-DE/2026/12/202612072300LaplandTree.jpg)|
 202612082300|TempleApollo|Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)|Im Glanz der Geschichte|![](/de-DE/2026/12/202612082300TempleApollo.jpg)|
+202612092300|CheshireDeer|Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)|Ein Hauch von Wildnis|![](/de-DE/2026/12/202612092300CheshireDeer.jpg)|

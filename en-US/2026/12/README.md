@@ -9,3 +9,4 @@
 202612070800|PearlHarborFlag|American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)|A day of infamy|![](/en-US/2026/12/202612070800PearlHarborFlag.jpg)|
 202612080800|LaplandTree|Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)|Dance of the Northern Lights|![](/en-US/2026/12/202612080800LaplandTree.jpg)|
 202612090800|TempleApollo|Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)|The golden glow of history|![](/en-US/2026/12/202612090800TempleApollo.jpg)|
+202612100800|CheshireDeer|Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)|Breath of the wild|![](/en-US/2026/12/202612100800CheshireDeer.jpg)|

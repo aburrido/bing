@@ -9,3 +9,4 @@
 202612070500|BNPsunrise|Moraine Lake, Banff National Park (© sara_winter/Getty Images)|Beauty in Banff|![](/en-CA/2026/12/202612070500BNPsunrise.jpg)|
 202612080500|LaplandTree|Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)|Dance of the Northern Lights|![](/en-CA/2026/12/202612080500LaplandTree.jpg)|
 202612090500|TempleApollo|Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)|The golden glow of history|![](/en-CA/2026/12/202612090500TempleApollo.jpg)|
+202612100500|CheshireDeer|Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)|Breath of the wild|![](/en-CA/2026/12/202612100500CheshireDeer.jpg)|
