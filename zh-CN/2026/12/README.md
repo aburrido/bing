@@ -11,3 +11,4 @@
 202612081600|TempleApollo|阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)|历史的金色光芒|![](/zh-CN/2026/12/202612081600TempleApollo.jpg)|
 202612091600|CheshireDeer|黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)|荒野的呼吸|![](/zh-CN/2026/12/202612091600CheshireDeer.jpg)|
 202612101600|ChoptaTrek|喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)|礼赞大自然的巨人|![](/zh-CN/2026/12/202612101600ChoptaTrek.jpg)|
+202612111600|PoinsettiaSparkle|一品红植株 (© egiadone/Getty Images)|礼赞节日宠儿|![](/zh-CN/2026/12/202612111600PoinsettiaSparkle.jpg)|
