@@ -10,3 +10,4 @@
 202612071500|LaplandTree|オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)|夜空に舞うオーロラ|![](/ja-JP/2026/12/202612071500LaplandTree.jpg)|
 202612081500|TempleApollo|アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)|黄金色に輝く古代遺跡|![](/ja-JP/2026/12/202612081500TempleApollo.jpg)|
 202612091500|CheshireDeer|夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library)|森に漂う白い息|![](/ja-JP/2026/12/202612091500CheshireDeer.jpg)|
+202612101500|ChoptaTrek|チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images)|大自然の巨人たち|![](/ja-JP/2026/12/202612101500ChoptaTrek.jpg)|
