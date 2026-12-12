@@ -11,3 +11,4 @@
 202612090000|TempleApollo|Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)|The golden glow of history|![](/en-GB/2026/12/202612090000TempleApollo.jpg)|
 202612100000|CheshireDeer|Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)|Breath of the wild|![](/en-GB/2026/12/202612100000CheshireDeer.jpg)|
 202612110000|ChoptaTrek|Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)|Celebrating nature's giants|![](/en-GB/2026/12/202612110000ChoptaTrek.jpg)|
+202612120000|PoinsettiaSparkle|Poinsettia plant (© egiadone/Getty Images)|Hailing a festive favourite|![](/en-GB/2026/12/202612120000PoinsettiaSparkle.jpg)|

@@ -11,3 +11,4 @@
 202612082300|TempleApollo|Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)|Im Glanz der Geschichte|![](/de-DE/2026/12/202612082300TempleApollo.jpg)|
 202612092300|CheshireDeer|Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)|Ein Hauch von Wildnis|![](/de-DE/2026/12/202612092300CheshireDeer.jpg)|
 202612102300|ChoptaTrek|Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)|Giganten der Natur|![](/de-DE/2026/12/202612102300ChoptaTrek.jpg)|
+202612112300|PoinsettiaSparkle|Weihnachtsstern (© egiadone/Getty Images)|Klassiker der Weihnachtszeit|![](/de-DE/2026/12/202612112300PoinsettiaSparkle.jpg)|

@@ -11,3 +11,4 @@
 202612082300|TempleApollo|Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)|Éclat doré de l’Histoire|![](/fr-FR/2026/12/202612082300TempleApollo.jpg)|
 202612092300|CheshireDeer|Daim à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)|Instant pour souffler|![](/fr-FR/2026/12/202612092300CheshireDeer.jpg)|
 202612102300|ChoptaTrek|Sommets himalayens depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)|Célébration des géants|![](/fr-FR/2026/12/202612102300ChoptaTrek.jpg)|
+202612112300|PoinsettiaSparkle|Poinsettia, l’étoile de Noël (© egiadone/Getty Images)|L’incontournable des fêtes de fin d'année|![](/fr-FR/2026/12/202612112300PoinsettiaSparkle.jpg)|
