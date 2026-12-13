@@ -12,3 +12,4 @@
 202612092300|CheshireDeer|Daim à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)|Instant pour souffler|![](/fr-FR/2026/12/202612092300CheshireDeer.jpg)|
 202612102300|ChoptaTrek|Sommets himalayens depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)|Célébration des géants|![](/fr-FR/2026/12/202612102300ChoptaTrek.jpg)|
 202612112300|PoinsettiaSparkle|Poinsettia, l’étoile de Noël (© egiadone/Getty Images)|L’incontournable des fêtes de fin d'année|![](/fr-FR/2026/12/202612112300PoinsettiaSparkle.jpg)|
+202612122300|FourGait|Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)|Petit mais robuste|![](/fr-FR/2026/12/202612122300FourGait.jpg)|

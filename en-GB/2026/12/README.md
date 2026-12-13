@@ -12,3 +12,4 @@
 202612100000|CheshireDeer|Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)|Breath of the wild|![](/en-GB/2026/12/202612100000CheshireDeer.jpg)|
 202612110000|ChoptaTrek|Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)|Celebrating nature's giants|![](/en-GB/2026/12/202612110000ChoptaTrek.jpg)|
 202612120000|PoinsettiaSparkle|Poinsettia plant (© egiadone/Getty Images)|Hailing a festive favourite|![](/en-GB/2026/12/202612120000PoinsettiaSparkle.jpg)|
+202612130000|FourGait|Icelandic horses at sunset (© Jude Limage/Getty Images)|Small but sturdy|![](/en-GB/2026/12/202612130000FourGait.jpg)|
