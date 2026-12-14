@@ -13,3 +13,4 @@
 202612101500|ChoptaTrek|チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images)|大自然の巨人たち|![](/ja-JP/2026/12/202612101500ChoptaTrek.jpg)|
 202612111500|PoinsettiaSparkle|ポインセチア (© egiadone/Getty Images)|クリスマスの人気者|![](/ja-JP/2026/12/202612111500PoinsettiaSparkle.jpg)|
 202612121500|FourGait|夕暮れのアイスランドホース (© Jude Limage/Getty Images)|小さくてもたくましい|![](/ja-JP/2026/12/202612121500FourGait.jpg)|
+202612131500|CarduelisFlammea|吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures)|冬の野鳥を探して|![](/ja-JP/2026/12/202612131500CarduelisFlammea.jpg)|

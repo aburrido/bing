@@ -13,3 +13,4 @@
 202612101830|ChoptaTrek|Panoramic view of Himalayan peaks from Chopta, Uttarakhand (© anand purohit/Getty Images)|Celebrating nature's giants|![](/en-IN/2026/12/202612101830ChoptaTrek.jpg)|
 202612111830|PoinsettiaSparkle|Poinsettia plant (© egiadone/Getty Images)|A splash of seasonal red|![](/en-IN/2026/12/202612111830PoinsettiaSparkle.jpg)|
 202612121830|FourGait|Icelandic horses at sunset (© Jude Limage/Getty Images)|Small but sturdy|![](/en-IN/2026/12/202612121830FourGait.jpg)|
+202612131830|CarduelisFlammea|Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)|Birdwatchers assemble!|![](/en-IN/2026/12/202612131830CarduelisFlammea.jpg)|

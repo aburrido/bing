@@ -13,3 +13,4 @@
 202612110500|ChoptaTrek|Vue panoramique des sommets de l’Himalaya depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)|Célébrons les géants de la nature|![](/fr-CA/2026/12/202612110500ChoptaTrek.jpg)|
 202612120500|PoinsettiaSparkle|Poinsettia (© egiadone/Getty Images)|Une vedette des Fêtes|![](/fr-CA/2026/12/202612120500PoinsettiaSparkle.jpg)|
 202612130500|FourGait|Chevaux islandais au coucher du soleil (© Jude Limage/Getty Images)|Petits mais robustes|![](/fr-CA/2026/12/202612130500FourGait.jpg)|
+202612140500|CarduelisFlammea|Sizerin flammé perché dans un aulne sous une tempête de neige, New York, États-Unis (© Marie Read/Minden Pictures)|À vos jumelles !|![](/fr-CA/2026/12/202612140500CarduelisFlammea.jpg)|
