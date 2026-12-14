@@ -14,3 +14,4 @@
 202612111600|PoinsettiaSparkle|一品红植株 (© egiadone/Getty Images)|礼赞节日宠儿|![](/zh-CN/2026/12/202612111600PoinsettiaSparkle.jpg)|
 202612121600|FourGait|夕阳下的冰岛马 (© Jude Limage/Getty Images)|身形虽小，强健坚韧|![](/zh-CN/2026/12/202612121600FourGait.jpg)|
 202612131600|CarduelisFlammea|暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)|观鸟爱好者，集合！|![](/zh-CN/2026/12/202612131600CarduelisFlammea.jpg)|
+202612141600|BlackForest|圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)|黑森林中的璀璨灯火|![](/zh-CN/2026/12/202612141600BlackForest.jpg)|

@@ -13,3 +13,4 @@
 202612110800|ChoptaTrek|Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)|Info|![](/en-AU/2026/12/202612110800ChoptaTrek.jpg)|
 202612120800|PoinsettiaSparkle|Poinsettia plant (© egiadone/Getty Images)|Info|![](/en-AU/2026/12/202612120800PoinsettiaSparkle.jpg)|
 202612130800|FourGait|Icelandic horses at sunset (© Jude Limage/Getty Images)|Info|![](/en-AU/2026/12/202612130800FourGait.jpg)|
+202612140800|CarduelisFlammea|Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)|Info|![](/en-AU/2026/12/202612140800CarduelisFlammea.jpg)|

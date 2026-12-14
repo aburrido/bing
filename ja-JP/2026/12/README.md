@@ -14,3 +14,4 @@
 202612111500|PoinsettiaSparkle|ポインセチア (© egiadone/Getty Images)|クリスマスの人気者|![](/ja-JP/2026/12/202612111500PoinsettiaSparkle.jpg)|
 202612121500|FourGait|夕暮れのアイスランドホース (© Jude Limage/Getty Images)|小さくてもたくましい|![](/ja-JP/2026/12/202612121500FourGait.jpg)|
 202612131500|CarduelisFlammea|吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures)|冬の野鳥を探して|![](/ja-JP/2026/12/202612131500CarduelisFlammea.jpg)|
+202612141500|BlackForest|ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)|光に包まれる黒い森|![](/ja-JP/2026/12/202612141500BlackForest.jpg)|
