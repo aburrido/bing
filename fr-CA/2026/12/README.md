@@ -14,3 +14,4 @@
 202612120500|PoinsettiaSparkle|Poinsettia (© egiadone/Getty Images)|Une vedette des Fêtes|![](/fr-CA/2026/12/202612120500PoinsettiaSparkle.jpg)|
 202612130500|FourGait|Chevaux islandais au coucher du soleil (© Jude Limage/Getty Images)|Petits mais robustes|![](/fr-CA/2026/12/202612130500FourGait.jpg)|
 202612140500|CarduelisFlammea|Sizerin flammé perché dans un aulne sous une tempête de neige, New York, États-Unis (© Marie Read/Minden Pictures)|À vos jumelles !|![](/fr-CA/2026/12/202612140500CarduelisFlammea.jpg)|
+202612150500|BlackForest|Marché de Noël dans les gorges de Ravenna, en Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)|La Forêt-Noire illuminée|![](/fr-CA/2026/12/202612150500BlackForest.jpg)|

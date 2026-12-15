@@ -14,3 +14,4 @@
 202612120500|PoinsettiaSparkle|Poinsettia plant (© egiadone/Getty Images)|Hailing a holiday favourite|![](/en-CA/2026/12/202612120500PoinsettiaSparkle.jpg)|
 202612130500|FourGait|Icelandic horses at sunset (© Jude Limage/Getty Images)|Small but sturdy|![](/en-CA/2026/12/202612130500FourGait.jpg)|
 202612140500|CarduelisFlammea|Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)|Birdwatchers assemble!|![](/en-CA/2026/12/202612140500CarduelisFlammea.jpg)|
+202612150500|BlackForest|Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)|Aglow in the Black Forest|![](/en-CA/2026/12/202612150500BlackForest.jpg)|
