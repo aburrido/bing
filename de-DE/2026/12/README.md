@@ -15,3 +15,4 @@
 202612122300|FourGait|Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)|Klein, aber oho!|![](/de-DE/2026/12/202612122300FourGait.jpg)|
 202612132300|CarduelisFlammea|Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures)|Gefiederter Besuch|![](/de-DE/2026/12/202612132300CarduelisFlammea.jpg)|
 202612142300|BlackForest|Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images)|Leuchten im Schwarzwald|![](/de-DE/2026/12/202612142300BlackForest.jpg)|
+202612152300|Pokljuka|Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)|Schnee und Alpenglühen|![](/de-DE/2026/12/202612152300Pokljuka.jpg)|

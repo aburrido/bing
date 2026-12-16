@@ -15,3 +15,4 @@
 202612122300|FourGait|Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)|Petit mais robuste|![](/fr-FR/2026/12/202612122300FourGait.jpg)|
 202612132300|CarduelisFlammea|Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures)|Avis aux ornithologues !|![](/fr-FR/2026/12/202612132300CarduelisFlammea.jpg)|
 202612142300|BlackForest|Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)|La Forêt-Noire s'illumine|![](/fr-FR/2026/12/202612142300BlackForest.jpg)|
+202612152300|Pokljuka|Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)|Neige et lueur alpine|![](/fr-FR/2026/12/202612152300Pokljuka.jpg)|
