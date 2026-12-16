@@ -16,3 +16,4 @@
 202612131500|CarduelisFlammea|吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures)|冬の野鳥を探して|![](/ja-JP/2026/12/202612131500CarduelisFlammea.jpg)|
 202612141500|BlackForest|ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)|光に包まれる黒い森|![](/ja-JP/2026/12/202612141500BlackForest.jpg)|
 202612151500|Pokljuka|朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)|雪山を染める朝の光|![](/ja-JP/2026/12/202612151500Pokljuka.jpg)|
+202612161500|TadamiLineTrain|第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)|絶景を楽しむ列車の旅|![](/ja-JP/2026/12/202612161500TadamiLineTrain.jpg)|

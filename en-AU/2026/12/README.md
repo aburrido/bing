@@ -15,3 +15,4 @@
 202612130800|FourGait|Icelandic horses at sunset (© Jude Limage/Getty Images)|Info|![](/en-AU/2026/12/202612130800FourGait.jpg)|
 202612140800|CarduelisFlammea|Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)|Info|![](/en-AU/2026/12/202612140800CarduelisFlammea.jpg)|
 202612150800|BigSurWild|Big Sur, California, USA (© kanonsky/Getty Images)|Info|![](/en-AU/2026/12/202612150800BigSurWild.jpg)|
+202612160800|Pokljuka|Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)|Info|![](/en-AU/2026/12/202612160800Pokljuka.jpg)|
