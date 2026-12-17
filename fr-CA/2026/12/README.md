@@ -16,3 +16,4 @@
 202612140500|CarduelisFlammea|Sizerin flammé perché dans un aulne sous une tempête de neige, New York, États-Unis (© Marie Read/Minden Pictures)|À vos jumelles !|![](/fr-CA/2026/12/202612140500CarduelisFlammea.jpg)|
 202612150500|BlackForest|Marché de Noël dans les gorges de Ravenna, en Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)|La Forêt-Noire illuminée|![](/fr-CA/2026/12/202612150500BlackForest.jpg)|
 202612160500|Pokljuka|Forêt d'épicéas et montagnes au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)|Neige et lueur alpine|![](/fr-CA/2026/12/202612160500Pokljuka.jpg)|
+202612170500|TadamiLineTrain|Premier pont sur la rivière Tadami, préfecture de Fukushima, Japon (© iStock/Getty Images Plus)|Le détour en vaut la vue|![](/fr-CA/2026/12/202612170500TadamiLineTrain.jpg)|
