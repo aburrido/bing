@@ -16,3 +16,4 @@
 202612131830|CarduelisFlammea|Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)|Birdwatchers assemble!|![](/en-IN/2026/12/202612131830CarduelisFlammea.jpg)|
 202612141830|BlackForest|Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)|Aglow in the Black Forest|![](/en-IN/2026/12/202612141830BlackForest.jpg)|
 202612151830|Pokljuka|Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)|Snow and alpenglow|![](/en-IN/2026/12/202612151830Pokljuka.jpg)|
+202612161830|TadamiLineTrain|First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)|Taking the scenic route|![](/en-IN/2026/12/202612161830TadamiLineTrain.jpg)|
