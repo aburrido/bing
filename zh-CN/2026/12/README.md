@@ -17,3 +17,4 @@
 202612141600|BlackForest|圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)|黑森林中的璀璨灯火|![](/zh-CN/2026/12/202612141600BlackForest.jpg)|
 202612151600|Pokljuka|日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)|白雪与山辉|![](/zh-CN/2026/12/202612151600Pokljuka.jpg)|
 202612161600|TadamiLineTrain|第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)|沿途皆是风景|![](/zh-CN/2026/12/202612161600TadamiLineTrain.jpg)|
+202612171600|PortoVenere|韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)|灵感闪耀的光芒|![](/zh-CN/2026/12/202612171600PortoVenere.jpg)|
