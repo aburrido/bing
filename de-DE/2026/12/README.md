@@ -17,3 +17,4 @@
 202612142300|BlackForest|Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images)|Leuchten im Schwarzwald|![](/de-DE/2026/12/202612142300BlackForest.jpg)|
 202612152300|Pokljuka|Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)|Schnee und Alpenglühen|![](/de-DE/2026/12/202612152300Pokljuka.jpg)|
 202612162300|TadamiLineTrain|Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)|Eine malerische Strecke|![](/de-DE/2026/12/202612162300TadamiLineTrain.jpg)|
+202612172300|PortoVenere|Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)|Glänzende Inspiration|![](/de-DE/2026/12/202612172300PortoVenere.jpg)|
