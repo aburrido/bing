@@ -18,3 +18,4 @@
 202612151500|Pokljuka|朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)|雪山を染める朝の光|![](/ja-JP/2026/12/202612151500Pokljuka.jpg)|
 202612161500|TadamiLineTrain|第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)|絶景を楽しむ列車の旅|![](/ja-JP/2026/12/202612161500TadamiLineTrain.jpg)|
 202612171500|PortoVenere|ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)|詩人を魅了した港町|![](/ja-JP/2026/12/202612171500PortoVenere.jpg)|
+202612181500|Ailuropoda|木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)|白と黒の冬景色|![](/ja-JP/2026/12/202612181500Ailuropoda.jpg)|
