@@ -17,3 +17,4 @@
 202612150500|BlackForest|Marché de Noël dans les gorges de Ravenna, en Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)|La Forêt-Noire illuminée|![](/fr-CA/2026/12/202612150500BlackForest.jpg)|
 202612160500|Pokljuka|Forêt d'épicéas et montagnes au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)|Neige et lueur alpine|![](/fr-CA/2026/12/202612160500Pokljuka.jpg)|
 202612170500|TadamiLineTrain|Premier pont sur la rivière Tadami, préfecture de Fukushima, Japon (© iStock/Getty Images Plus)|Le détour en vaut la vue|![](/fr-CA/2026/12/202612170500TadamiLineTrain.jpg)|
+202612180500|PortoVenere|Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)|La lueur de l'inspiration|![](/fr-CA/2026/12/202612180500PortoVenere.jpg)|

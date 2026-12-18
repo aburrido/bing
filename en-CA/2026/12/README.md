@@ -17,3 +17,4 @@
 202612150500|BlackForest|Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)|Aglow in the Black Forest|![](/en-CA/2026/12/202612150500BlackForest.jpg)|
 202612160500|Pokljuka|Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)|Snow and alpenglow|![](/en-CA/2026/12/202612160500Pokljuka.jpg)|
 202612170500|TadamiLineTrain|First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)|Taking the scenic route|![](/en-CA/2026/12/202612170500TadamiLineTrain.jpg)|
+202612180500|PortoVenere|Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)|The glow of inspiration|![](/en-CA/2026/12/202612180500PortoVenere.jpg)|
