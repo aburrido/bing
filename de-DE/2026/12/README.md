@@ -19,3 +19,4 @@
 202612162300|TadamiLineTrain|Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)|Eine malerische Strecke|![](/de-DE/2026/12/202612162300TadamiLineTrain.jpg)|
 202612172300|PortoVenere|Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)|Glänzende Inspiration|![](/de-DE/2026/12/202612172300PortoVenere.jpg)|
 202612182300|Ailuropoda|Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)|Winter in schwarz-weiß|![](/de-DE/2026/12/202612182300Ailuropoda.jpg)|
+202612192300|Hamnoy|Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)|Leuchtende Polarnacht|![](/de-DE/2026/12/202612192300Hamnoy.jpg)|
