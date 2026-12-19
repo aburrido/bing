@@ -18,3 +18,4 @@
 202612160800|Pokljuka|Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)|Snow and alpenglow|![](/en-US/2026/12/202612160800Pokljuka.jpg)|
 202612170800|TadamiLineTrain|First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)|Taking the scenic route|![](/en-US/2026/12/202612170800TadamiLineTrain.jpg)|
 202612180800|PortoVenere|Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)|The glow of inspiration|![](/en-US/2026/12/202612180800PortoVenere.jpg)|
+202612190800|Ailuropoda|Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)|A black and white winter|![](/en-US/2026/12/202612190800Ailuropoda.jpg)|
