@@ -18,3 +18,4 @@
 202612152300|Pokljuka|Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)|Schnee und Alpenglühen|![](/de-DE/2026/12/202612152300Pokljuka.jpg)|
 202612162300|TadamiLineTrain|Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus)|Eine malerische Strecke|![](/de-DE/2026/12/202612162300TadamiLineTrain.jpg)|
 202612172300|PortoVenere|Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)|Glänzende Inspiration|![](/de-DE/2026/12/202612172300PortoVenere.jpg)|
+202612182300|Ailuropoda|Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)|Winter in schwarz-weiß|![](/de-DE/2026/12/202612182300Ailuropoda.jpg)|

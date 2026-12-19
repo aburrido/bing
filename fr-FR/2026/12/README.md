@@ -18,3 +18,4 @@
 202612152300|Pokljuka|Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy)|Neige et lueur alpine|![](/fr-FR/2026/12/202612152300Pokljuka.jpg)|
 202612162300|TadamiLineTrain|Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus)|Emprunter l’itinéraire panoramique|![](/fr-FR/2026/12/202612162300TadamiLineTrain.jpg)|
 202612172300|PortoVenere|Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)|Lueur d'inspiration|![](/fr-FR/2026/12/202612172300PortoVenere.jpg)|
+202612182300|Ailuropoda|Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)|Hiver en noir et blanc|![](/fr-FR/2026/12/202612182300Ailuropoda.jpg)|
