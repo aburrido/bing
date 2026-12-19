@@ -19,3 +19,4 @@
 202612161500|TadamiLineTrain|第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)|絶景を楽しむ列車の旅|![](/ja-JP/2026/12/202612161500TadamiLineTrain.jpg)|
 202612171500|PortoVenere|ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)|詩人を魅了した港町|![](/ja-JP/2026/12/202612171500PortoVenere.jpg)|
 202612181500|Ailuropoda|木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)|白と黒の冬景色|![](/ja-JP/2026/12/202612181500Ailuropoda.jpg)|
+202612191500|Hamnoy|ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock)|極夜を彩る温かな光|![](/ja-JP/2026/12/202612191500Hamnoy.jpg)|

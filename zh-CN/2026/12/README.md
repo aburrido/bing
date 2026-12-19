@@ -19,3 +19,4 @@
 202612161600|TadamiLineTrain|第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)|沿途皆是风景|![](/zh-CN/2026/12/202612161600TadamiLineTrain.jpg)|
 202612171600|PortoVenere|韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)|灵感闪耀的光芒|![](/zh-CN/2026/12/202612171600PortoVenere.jpg)|
 202612181600|Ailuropoda|两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)|黑白相映的冬天|![](/zh-CN/2026/12/202612181600Ailuropoda.jpg)|
+202612191600|Hamnoy|哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)|温暖极夜|![](/zh-CN/2026/12/202612191600Hamnoy.jpg)|
