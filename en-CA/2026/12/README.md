@@ -19,3 +19,4 @@
 202612170500|TadamiLineTrain|First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)|Taking the scenic route|![](/en-CA/2026/12/202612170500TadamiLineTrain.jpg)|
 202612180500|PortoVenere|Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)|The glow of inspiration|![](/en-CA/2026/12/202612180500PortoVenere.jpg)|
 202612190500|Ailuropoda|Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)|A black and white winter|![](/en-CA/2026/12/202612190500Ailuropoda.jpg)|
+202612200500|Hamnoy|Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)|Warming up the polar night|![](/en-CA/2026/12/202612200500Hamnoy.jpg)|

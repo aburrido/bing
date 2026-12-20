@@ -19,3 +19,4 @@
 202612170800|BosqueGeese|Snow geese fly in Bosque del Apache wildlife refuge, New Mexico, USA (© John Morrison/Getty Images)|Info|![](/en-AU/2026/12/202612170800BosqueGeese.jpg)|
 202612180800|PortoVenere|Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)|Info|![](/en-AU/2026/12/202612180800PortoVenere.jpg)|
 202612190800|Ailuropoda|Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)|Info|![](/en-AU/2026/12/202612190800Ailuropoda.jpg)|
+202612200800|Hamnoy|Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)|Info|![](/en-AU/2026/12/202612200800Hamnoy.jpg)|
