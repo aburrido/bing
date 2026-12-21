@@ -21,3 +21,4 @@
 202612181500|Ailuropoda|木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)|白と黒の冬景色|![](/ja-JP/2026/12/202612181500Ailuropoda.jpg)|
 202612191500|Hamnoy|ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock)|極夜を彩る温かな光|![](/ja-JP/2026/12/202612191500Hamnoy.jpg)|
 202612201500|KunmingSolstice|北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)|冬至の夕日に輝く橋|![](/ja-JP/2026/12/202612201500KunmingSolstice.jpg)|
+202612211500|HolidayNeddick|: クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)|灯台を彩るクリスマスの光|![](/ja-JP/2026/12/202612211500HolidayNeddick.jpg)|

@@ -21,3 +21,4 @@
 202612181600|Ailuropoda|两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)|黑白相映的冬天|![](/zh-CN/2026/12/202612181600Ailuropoda.jpg)|
 202612191600|Hamnoy|哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)|温暖极夜|![](/zh-CN/2026/12/202612191600Hamnoy.jpg)|
 202612201600|BNPsunrise|梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)|班夫的美景|![](/zh-CN/2026/12/202612201600BNPsunrise.jpg)|
+202612211600|KunmingSolstice|七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)|最长之夜的金色光芒|![](/zh-CN/2026/12/202612211600KunmingSolstice.jpg)|
