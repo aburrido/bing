@@ -20,3 +20,4 @@
 202612180500|PortoVenere|Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)|La lueur de l'inspiration|![](/fr-CA/2026/12/202612180500PortoVenere.jpg)|
 202612190500|Ailuropoda|Deux pandas géants grimpant à un arbre, Sichuan, Chine (© Juan Carlos Munoz/Minden)|Un hiver en noir et blanc|![](/fr-CA/2026/12/202612190500Ailuropoda.jpg)|
 202612200500|Hamnoy|Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)|Réchauffer la nuit polaire|![](/fr-CA/2026/12/202612200500Hamnoy.jpg)|
+202612210500|KunmingSolstice|Le pont aux Dix-Sept-Arches sur le lac Kunming, au Palais d’Été de Pékin, Chine (© bingdian/Getty Images)|Une lumière dorée pour la plus longue nuit|![](/fr-CA/2026/12/202612210500KunmingSolstice.jpg)|
