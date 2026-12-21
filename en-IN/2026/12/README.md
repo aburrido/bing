@@ -21,3 +21,4 @@
 202612181830|Ailuropoda|Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)|A black and white winter|![](/en-IN/2026/12/202612181830Ailuropoda.jpg)|
 202612191830|Hamnoy|Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)|Warming up the polar night|![](/en-IN/2026/12/202612191830Hamnoy.jpg)|
 202612201830|KunmingSolstice|The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)|Golden light on the longest night|![](/en-IN/2026/12/202612201830KunmingSolstice.jpg)|
+202612211830|HolidayNeddick|Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)|A nub of festive magic|![](/en-IN/2026/12/202612211830HolidayNeddick.jpg)|
