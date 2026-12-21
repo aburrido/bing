@@ -20,3 +20,4 @@
 202612172300|PortoVenere|Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)|Glänzende Inspiration|![](/de-DE/2026/12/202612172300PortoVenere.jpg)|
 202612182300|Ailuropoda|Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)|Winter in schwarz-weiß|![](/de-DE/2026/12/202612182300Ailuropoda.jpg)|
 202612192300|Hamnoy|Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)|Leuchtende Polarnacht|![](/de-DE/2026/12/202612192300Hamnoy.jpg)|
+202612202300|KunmingSolstice|Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images)|Goldenes Licht in der längsten Nacht|![](/de-DE/2026/12/202612202300KunmingSolstice.jpg)|

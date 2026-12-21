@@ -20,3 +20,4 @@
 202612172300|PortoVenere|Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)|Lueur d'inspiration|![](/fr-FR/2026/12/202612172300PortoVenere.jpg)|
 202612182300|Ailuropoda|Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)|Hiver en noir et blanc|![](/fr-FR/2026/12/202612182300Ailuropoda.jpg)|
 202612192300|Hamnoy|Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)|De quoi réchauffer les nuits polaires|![](/fr-FR/2026/12/202612192300Hamnoy.jpg)|
+202612202300|KunmingSolstice|Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images)|Lumière dorée sous les arches|![](/fr-FR/2026/12/202612202300KunmingSolstice.jpg)|
