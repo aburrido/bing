@@ -22,3 +22,4 @@
 202612192300|Hamnoy|Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)|Leuchtende Polarnacht|![](/de-DE/2026/12/202612192300Hamnoy.jpg)|
 202612202300|KunmingSolstice|Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images)|Goldenes Licht in der längsten Nacht|![](/de-DE/2026/12/202612202300KunmingSolstice.jpg)|
 202612212300|HolidayNeddick|Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images)|Licht im Dunkel|![](/de-DE/2026/12/202612212300HolidayNeddick.jpg)|
+202612222300|EdinburghHoliday|Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images)|In Licht gehüllt|![](/de-DE/2026/12/202612222300EdinburghHoliday.jpg)|
