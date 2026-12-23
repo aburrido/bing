@@ -23,3 +23,4 @@
 202612201500|KunmingSolstice|北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)|冬至の夕日に輝く橋|![](/ja-JP/2026/12/202612201500KunmingSolstice.jpg)|
 202612211500|HolidayNeddick|: クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)|灯台を彩るクリスマスの光|![](/ja-JP/2026/12/202612211500HolidayNeddick.jpg)|
 202612221500|EdinburghHoliday|エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images)|光に包まれた歴史的建物|![](/ja-JP/2026/12/202612221500EdinburghHoliday.jpg)|
+202612231500|SantaStockings|ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)|クリスマスを待つ夜|![](/ja-JP/2026/12/202612231500SantaStockings.jpg)|
