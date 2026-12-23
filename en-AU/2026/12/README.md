@@ -22,3 +22,4 @@
 202612200800|Hamnoy|Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)|Info|![](/en-AU/2026/12/202612200800Hamnoy.jpg)|
 202612210800|KunmingSolstice|The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)|Info|![](/en-AU/2026/12/202612210800KunmingSolstice.jpg)|
 202612220800|Campeche|Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)|Info|![](/en-AU/2026/12/202612220800Campeche.jpg)|
+202612230800|IcelandBraided|Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)|Info|![](/en-AU/2026/12/202612230800IcelandBraided.jpg)|

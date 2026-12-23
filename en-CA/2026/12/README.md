@@ -22,3 +22,4 @@
 202612200500|Hamnoy|Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)|Warming up the polar night|![](/en-CA/2026/12/202612200500Hamnoy.jpg)|
 202612210500|KunmingSolstice|The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)|Golden light on the longest night|![](/en-CA/2026/12/202612210500KunmingSolstice.jpg)|
 202612220500|HolidayNeddick|Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)|A nub of holiday magic|![](/en-CA/2026/12/202612220500HolidayNeddick.jpg)|
+202612230500|EdinburghHoliday|The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)|Wrapped in lights|![](/en-CA/2026/12/202612230500EdinburghHoliday.jpg)|

@@ -22,3 +22,4 @@
 202612200500|Hamnoy|Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)|Réchauffer la nuit polaire|![](/fr-CA/2026/12/202612200500Hamnoy.jpg)|
 202612210500|KunmingSolstice|Le pont aux Dix-Sept-Arches sur le lac Kunming, au Palais d’Été de Pékin, Chine (© bingdian/Getty Images)|Une lumière dorée pour la plus longue nuit|![](/fr-CA/2026/12/202612210500KunmingSolstice.jpg)|
 202612220500|HolidayNeddick|Illuminations de Noël au phare de Cape Neddick, Maine, États-Unis (© DenisTangneyJr/Getty Images)|Un phare de magie des Fêtes|![](/fr-CA/2026/12/202612220500HolidayNeddick.jpg)|
+202612230500|EdinburghHoliday|Le Dome, Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)|Enveloppé de lumières|![](/fr-CA/2026/12/202612230500EdinburghHoliday.jpg)|
