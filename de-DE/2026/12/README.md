@@ -23,3 +23,4 @@
 202612202300|KunmingSolstice|Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images)|Goldenes Licht in der längsten Nacht|![](/de-DE/2026/12/202612202300KunmingSolstice.jpg)|
 202612212300|HolidayNeddick|Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images)|Licht im Dunkel|![](/de-DE/2026/12/202612212300HolidayNeddick.jpg)|
 202612222300|EdinburghHoliday|Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images)|In Licht gehüllt|![](/de-DE/2026/12/202612222300EdinburghHoliday.jpg)|
+202612232300|SantaStockings|Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)|Stille Nacht|![](/de-DE/2026/12/202612232300SantaStockings.jpg)|
