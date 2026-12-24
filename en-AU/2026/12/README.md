@@ -23,3 +23,4 @@
 202612210800|KunmingSolstice|The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)|Info|![](/en-AU/2026/12/202612210800KunmingSolstice.jpg)|
 202612220800|Campeche|Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)|Info|![](/en-AU/2026/12/202612220800Campeche.jpg)|
 202612230800|IcelandBraided|Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)|Info|![](/en-AU/2026/12/202612230800IcelandBraided.jpg)|
+202612240800|TadamiLineTrain|First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)|Info|![](/en-AU/2026/12/202612240800TadamiLineTrain.jpg)|
