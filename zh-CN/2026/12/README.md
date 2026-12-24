@@ -24,3 +24,4 @@
 202612211600|KunmingSolstice|七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)|最长之夜的金色光芒|![](/zh-CN/2026/12/202612211600KunmingSolstice.jpg)|
 202612221600|EdinburghHoliday|穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)|披上璀璨灯饰|![](/zh-CN/2026/12/202612221600EdinburghHoliday.jpg)|
 202612231600|SantaStockings|圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)|圣诞节前夜|![](/zh-CN/2026/12/202612231600SantaStockings.jpg)|
+202612241600|LittleReindeer|冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)|节日快乐！|![](/zh-CN/2026/12/202612241600LittleReindeer.jpg)|
