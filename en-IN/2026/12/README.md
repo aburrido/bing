@@ -25,3 +25,4 @@
 202612221830|EdinburghHoliday|The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)|Wrapped in lights|![](/en-IN/2026/12/202612221830EdinburghHoliday.jpg)|
 202612231830|SantaStockings|Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)|'Twas the night before Christmas|![](/en-IN/2026/12/202612231830SantaStockings.jpg)|
 202612241830|LittleReindeer|Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)|Walking in a reindeer wonderland|![](/en-IN/2026/12/202612241830LittleReindeer.jpg)|
+202612251830|DerbyshireSnow|Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)|A breath of fresh air|![](/en-IN/2026/12/202612251830DerbyshireSnow.jpg)|
