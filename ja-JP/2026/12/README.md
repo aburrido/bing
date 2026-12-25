@@ -25,3 +25,4 @@
 202612221500|EdinburghHoliday|エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images)|光に包まれた歴史的建物|![](/ja-JP/2026/12/202612221500EdinburghHoliday.jpg)|
 202612231500|SantaStockings|ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)|クリスマスを待つ夜|![](/ja-JP/2026/12/202612231500SantaStockings.jpg)|
 202612241500|LittleReindeer|冬のトナカイ、ラップランド地方、フィンランド (© Oliver Borchert/Shutterstock)|メリークリスマス！|![](/ja-JP/2026/12/202612241500LittleReindeer.jpg)|
+202612251500|DerbyshireSnow|ピーク・ディストリクト国立公園、ダービーシャー州、イングランド  (© Pete Rowbottom/Getty Images)|冬の澄んだ空気を感じて|![](/ja-JP/2026/12/202612251500DerbyshireSnow.jpg)|
