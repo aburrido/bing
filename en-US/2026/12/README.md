@@ -24,3 +24,4 @@
 202612220800|HolidayNeddick|Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)|A nub of holiday magic|![](/en-US/2026/12/202612220800HolidayNeddick.jpg)|
 202612230800|EdinburghHoliday|The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)|Wrapped in lights|![](/en-US/2026/12/202612230800EdinburghHoliday.jpg)|
 202612240800|SantaStockings|Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)|'Twas the night before Christmas|![](/en-US/2026/12/202612240800SantaStockings.jpg)|
+202612250800|LittleReindeer|Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)|Happy holidays!|![](/en-US/2026/12/202612250800LittleReindeer.jpg)|
