@@ -24,3 +24,4 @@
 202612212300|HolidayNeddick|Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images)|Cap sur la lumière|![](/fr-FR/2026/12/202612212300HolidayNeddick.jpg)|
 202612222300|EdinburghHoliday|Restaurant The Dome à Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)|Enveloppé de lumières|![](/fr-FR/2026/12/202612222300EdinburghHoliday.jpg)|
 202612232300|SantaStockings|Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)|La nuit la plus longue|![](/fr-FR/2026/12/202612232300SantaStockings.jpg)|
+202612242300|LittleReindeer|Rennes en Laponie, Finlande (© Oliver Borchert/Shutterstock)|Joyeuses fêtes !|![](/fr-FR/2026/12/202612242300LittleReindeer.jpg)|
