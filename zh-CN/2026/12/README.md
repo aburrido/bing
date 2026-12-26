@@ -26,3 +26,4 @@
 202612231600|SantaStockings|圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)|圣诞节前夜|![](/zh-CN/2026/12/202612231600SantaStockings.jpg)|
 202612241600|LittleReindeer|冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)|节日快乐！|![](/zh-CN/2026/12/202612241600LittleReindeer.jpg)|
 202612251600|DerbyshireSnow|峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)|去户外透透气|![](/zh-CN/2026/12/202612251600DerbyshireSnow.jpg)|
+202612261600|GreenlandAurora|北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)|冰山诞生的地方|![](/zh-CN/2026/12/202612261600GreenlandAurora.jpg)|

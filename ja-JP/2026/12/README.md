@@ -26,3 +26,4 @@
 202612231500|SantaStockings|ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)|クリスマスを待つ夜|![](/ja-JP/2026/12/202612231500SantaStockings.jpg)|
 202612241500|LittleReindeer|冬のトナカイ、ラップランド地方、フィンランド (© Oliver Borchert/Shutterstock)|メリークリスマス！|![](/ja-JP/2026/12/202612241500LittleReindeer.jpg)|
 202612251500|DerbyshireSnow|ピーク・ディストリクト国立公園、ダービーシャー州、イングランド  (© Pete Rowbottom/Getty Images)|冬の澄んだ空気を感じて|![](/ja-JP/2026/12/202612251500DerbyshireSnow.jpg)|
+202612261500|GreenlandAurora|イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)|巨大な氷山が生まれる場所|![](/ja-JP/2026/12/202612261500GreenlandAurora.jpg)|
