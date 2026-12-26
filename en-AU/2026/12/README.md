@@ -25,3 +25,4 @@
 202612230800|IcelandBraided|Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)|Info|![](/en-AU/2026/12/202612230800IcelandBraided.jpg)|
 202612240800|TadamiLineTrain|First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)|Info|![](/en-AU/2026/12/202612240800TadamiLineTrain.jpg)|
 202612250800|LittleReindeer|Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)|Info|![](/en-AU/2026/12/202612250800LittleReindeer.jpg)|
+202612260800|DerbyshireSnow|Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)|Info|![](/en-AU/2026/12/202612260800DerbyshireSnow.jpg)|
