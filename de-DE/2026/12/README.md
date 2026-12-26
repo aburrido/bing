@@ -25,3 +25,4 @@
 202612222300|EdinburghHoliday|Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images)|In Licht gehüllt|![](/de-DE/2026/12/202612222300EdinburghHoliday.jpg)|
 202612232300|SantaStockings|Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)|Stille Nacht|![](/de-DE/2026/12/202612232300SantaStockings.jpg)|
 202612242300|LittleReindeer|Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock)|Frohe Feiertage!|![](/de-DE/2026/12/202612242300LittleReindeer.jpg)|
+202612252300|DerbyshireSnow|Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images)|Frische Winterluft|![](/de-DE/2026/12/202612252300DerbyshireSnow.jpg)|
