@@ -26,3 +26,4 @@
 202612240800|SantaStockings|Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)|'Twas the night before Christmas|![](/en-US/2026/12/202612240800SantaStockings.jpg)|
 202612250800|LittleReindeer|Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)|Happy holidays!|![](/en-US/2026/12/202612250800LittleReindeer.jpg)|
 202612260800|DerbyshireSnow|Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)|A breath of fresh air|![](/en-US/2026/12/202612260800DerbyshireSnow.jpg)|
+202612270800|GreenlandAurora|Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)|Where icebergs are born|![](/en-US/2026/12/202612270800GreenlandAurora.jpg)|

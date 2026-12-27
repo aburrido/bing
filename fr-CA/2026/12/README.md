@@ -26,3 +26,4 @@
 202612240500|SantaStockings|Boules à neige dans un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)|Par un soir de veille de Noël|![](/fr-CA/2026/12/202612240500SantaStockings.jpg)|
 202612250500|LittleReindeer|Renne en hiver, Laponie, Finlande (© Oliver Borchert/Shutterstock)|Joyeuses Fêtes !|![](/fr-CA/2026/12/202612250500LittleReindeer.jpg)|
 202612260500|DerbyshireSnow|Parc national du Peak District, Derbyshire, Angleterre (© Pete Rowbottom/Getty Images)|Une bouffée d’air frais|![](/fr-CA/2026/12/202612260500DerbyshireSnow.jpg)|
+202612270500|GreenlandAurora|Aurore boréale au-dessus d’Ilulissat, Groenland (© nevereverro/Getty Images)|Là où naissent les icebergs|![](/fr-CA/2026/12/202612270500GreenlandAurora.jpg)|
