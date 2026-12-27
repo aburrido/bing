@@ -26,3 +26,4 @@
 202612232300|SantaStockings|Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)|La nuit la plus longue|![](/fr-FR/2026/12/202612232300SantaStockings.jpg)|
 202612242300|LittleReindeer|Rennes en Laponie, Finlande (© Oliver Borchert/Shutterstock)|Joyeuses fêtes !|![](/fr-FR/2026/12/202612242300LittleReindeer.jpg)|
 202612252300|DerbyshireSnow|Parc national du Peak District, Derbyshire, Angleterre (© Pete Rowbottom/Getty Images)|Bouffée d’air frais|![](/fr-FR/2026/12/202612252300DerbyshireSnow.jpg)|
+202612262300|GreenlandAurora|Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images)|Là où naissent les icebergs|![](/fr-FR/2026/12/202612262300GreenlandAurora.jpg)|

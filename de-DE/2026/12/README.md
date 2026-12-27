@@ -26,3 +26,4 @@
 202612232300|SantaStockings|Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images)|Stille Nacht|![](/de-DE/2026/12/202612232300SantaStockings.jpg)|
 202612242300|LittleReindeer|Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock)|Frohe Feiertage!|![](/de-DE/2026/12/202612242300LittleReindeer.jpg)|
 202612252300|DerbyshireSnow|Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images)|Frische Winterluft|![](/de-DE/2026/12/202612252300DerbyshireSnow.jpg)|
+202612262300|GreenlandAurora|Nordlicht über Ilulissat, Grönland (© nevereverro/Getty Images)|Wo Eisberge entstehen|![](/de-DE/2026/12/202612262300GreenlandAurora.jpg)|
