@@ -27,3 +27,4 @@
 202612241830|LittleReindeer|Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)|Walking in a reindeer wonderland|![](/en-IN/2026/12/202612241830LittleReindeer.jpg)|
 202612251830|DerbyshireSnow|Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)|A breath of fresh air|![](/en-IN/2026/12/202612251830DerbyshireSnow.jpg)|
 202612261830|GreenlandAurora|Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)|Where icebergs are born|![](/en-IN/2026/12/202612261830GreenlandAurora.jpg)|
+202612271830|GwaliorTemple|Sas Bahu Temple, Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock)|Carved in sandstone|![](/en-IN/2026/12/202612271830GwaliorTemple.jpg)|
