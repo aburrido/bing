@@ -28,3 +28,4 @@
 202612251600|DerbyshireSnow|峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)|去户外透透气|![](/zh-CN/2026/12/202612251600DerbyshireSnow.jpg)|
 202612261600|GreenlandAurora|北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)|冰山诞生的地方|![](/zh-CN/2026/12/202612261600GreenlandAurora.jpg)|
 202612271600|GwaliorTemple|萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)|砂岩上的雕刻|![](/zh-CN/2026/12/202612271600GwaliorTemple.jpg)|
+202612281600|BoholHills|巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)|初尝巧克力山|![](/zh-CN/2026/12/202612281600BoholHills.jpg)|

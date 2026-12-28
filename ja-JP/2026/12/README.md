@@ -28,3 +28,4 @@
 202612251500|DerbyshireSnow|ピーク・ディストリクト国立公園、ダービーシャー州、イングランド  (© Pete Rowbottom/Getty Images)|冬の澄んだ空気を感じて|![](/ja-JP/2026/12/202612251500DerbyshireSnow.jpg)|
 202612261500|GreenlandAurora|イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)|巨大な氷山が生まれる場所|![](/ja-JP/2026/12/202612261500GreenlandAurora.jpg)|
 202612271500|GwaliorTemple|サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock)|砂岩に刻まれた芸術|![](/ja-JP/2026/12/202612271500GwaliorTemple.jpg)|
+202612281500|BoholHills|チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images)|緑に包まれたチョコレートヒルズ|![](/ja-JP/2026/12/202612281500BoholHills.jpg)|
