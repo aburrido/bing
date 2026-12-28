@@ -27,3 +27,4 @@
 202612242300|LittleReindeer|Rennes en Laponie, Finlande (© Oliver Borchert/Shutterstock)|Joyeuses fêtes !|![](/fr-FR/2026/12/202612242300LittleReindeer.jpg)|
 202612252300|DerbyshireSnow|Parc national du Peak District, Derbyshire, Angleterre (© Pete Rowbottom/Getty Images)|Bouffée d’air frais|![](/fr-FR/2026/12/202612252300DerbyshireSnow.jpg)|
 202612262300|GreenlandAurora|Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images)|Là où naissent les icebergs|![](/fr-FR/2026/12/202612262300GreenlandAurora.jpg)|
+202612272300|GwaliorTemple|Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)|Sculpté dans le grès|![](/fr-FR/2026/12/202612272300GwaliorTemple.jpg)|
