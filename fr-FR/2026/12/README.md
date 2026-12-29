@@ -28,3 +28,4 @@
 202612252300|DerbyshireSnow|Parc national du Peak District, Derbyshire, Angleterre (© Pete Rowbottom/Getty Images)|Bouffée d’air frais|![](/fr-FR/2026/12/202612252300DerbyshireSnow.jpg)|
 202612262300|GreenlandAurora|Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images)|Là où naissent les icebergs|![](/fr-FR/2026/12/202612262300GreenlandAurora.jpg)|
 202612272300|GwaliorTemple|Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)|Sculpté dans le grès|![](/fr-FR/2026/12/202612272300GwaliorTemple.jpg)|
+202612282300|BoholHills|Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images)|Un nom savoureux|![](/fr-FR/2026/12/202612282300BoholHills.jpg)|
