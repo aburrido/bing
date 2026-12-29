@@ -29,3 +29,4 @@
 202612261830|GreenlandAurora|Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)|Where icebergs are born|![](/en-IN/2026/12/202612261830GreenlandAurora.jpg)|
 202612271830|GwaliorTemple|Sas Bahu Temple, Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock)|Carved in sandstone|![](/en-IN/2026/12/202612271830GwaliorTemple.jpg)|
 202612281830|BoholHills|Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)|A taste of the Chocolate Hills|![](/en-IN/2026/12/202612281830BoholHills.jpg)|
+202612291830|CastleCalascio|Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)|A fortress in the sky|![](/en-IN/2026/12/202612291830CastleCalascio.jpg)|
