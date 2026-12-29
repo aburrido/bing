@@ -29,3 +29,4 @@
 202612261600|GreenlandAurora|北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)|冰山诞生的地方|![](/zh-CN/2026/12/202612261600GreenlandAurora.jpg)|
 202612271600|GwaliorTemple|萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)|砂岩上的雕刻|![](/zh-CN/2026/12/202612271600GwaliorTemple.jpg)|
 202612281600|BoholHills|巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)|初尝巧克力山|![](/zh-CN/2026/12/202612281600BoholHills.jpg)|
+202612291600|CastleCalascio|卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)|云端堡垒|![](/zh-CN/2026/12/202612291600CastleCalascio.jpg)|

@@ -29,3 +29,4 @@
 202612261500|GreenlandAurora|イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)|巨大な氷山が生まれる場所|![](/ja-JP/2026/12/202612261500GreenlandAurora.jpg)|
 202612271500|GwaliorTemple|サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock)|砂岩に刻まれた芸術|![](/ja-JP/2026/12/202612271500GwaliorTemple.jpg)|
 202612281500|BoholHills|チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images)|緑に包まれたチョコレートヒルズ|![](/ja-JP/2026/12/202612281500BoholHills.jpg)|
+202612291500|CastleCalascio|ロッカ・カラーショ城、アブルッツォ州、イタリア (© Robert Harding/Adobe Stock)|天空にそびえる城塞|![](/ja-JP/2026/12/202612291500CastleCalascio.jpg)|
