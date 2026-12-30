@@ -30,3 +30,4 @@
 202612272300|GwaliorTemple|Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien (© ImagesofIndia/Shutterstock)|In Sandstein geschnitzt|![](/de-DE/2026/12/202612272300GwaliorTemple.jpg)|
 202612282300|BoholHills|Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images)|Hügel aus Schokolade|![](/de-DE/2026/12/202612282300BoholHills.jpg)|
 202612292300|CastleCalascio|Burg Rocca Calascio, Abruzzen, Italien (© Robert Harding/Adobe Stock)|Eine Festung im Himmel|![](/de-DE/2026/12/202612292300CastleCalascio.jpg)|
+202612302300|LondonNYE|Big Ben um Mitternacht zu Silvester, London, England (© oversnap/Getty Images)|Lebe wohl 2026!|![](/de-DE/2026/12/202612302300LondonNYE.jpg)|

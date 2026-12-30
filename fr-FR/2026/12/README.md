@@ -30,3 +30,4 @@
 202612272300|GwaliorTemple|Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)|Sculpté dans le grès|![](/fr-FR/2026/12/202612272300GwaliorTemple.jpg)|
 202612282300|BoholHills|Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images)|Un nom savoureux|![](/fr-FR/2026/12/202612282300BoholHills.jpg)|
 202612292300|CastleCalascio|Rocca Calascio, les Abruzzes, Italie (© Robert Harding/Adobe Stock)|Château dans les airs|![](/fr-FR/2026/12/202612292300CastleCalascio.jpg)|
+202612302300|LondonNYE|Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images)|Au revoir 2026, bon réveillon !|![](/fr-FR/2026/12/202612302300LondonNYE.jpg)|
