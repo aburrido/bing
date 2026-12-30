@@ -29,3 +29,4 @@
 202612270500|GreenlandAurora|Aurore boréale au-dessus d’Ilulissat, Groenland (© nevereverro/Getty Images)|Là où naissent les icebergs|![](/fr-CA/2026/12/202612270500GreenlandAurora.jpg)|
 202612280500|GwaliorTemple|Temple Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)|Sculpté dans le grès|![](/fr-CA/2026/12/202612280500GwaliorTemple.jpg)|
 202612290500|BoholHills|Chocolate Hills à Bohol, aux Philippines (© Maciej Rutkowski/Getty Images)|À la découverte des Chocolate Hills|![](/fr-CA/2026/12/202612290500BoholHills.jpg)|
+202612300500|CastleCalascio|Château de Rocca Calascio, Abruzzes, Italie (© Robert Harding/Adobe Stock)|Une forteresse dans le ciel|![](/fr-CA/2026/12/202612300500CastleCalascio.jpg)|
