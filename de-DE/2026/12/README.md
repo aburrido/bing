@@ -29,3 +29,4 @@
 202612262300|GreenlandAurora|Nordlicht über Ilulissat, Grönland (© nevereverro/Getty Images)|Wo Eisberge entstehen|![](/de-DE/2026/12/202612262300GreenlandAurora.jpg)|
 202612272300|GwaliorTemple|Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien (© ImagesofIndia/Shutterstock)|In Sandstein geschnitzt|![](/de-DE/2026/12/202612272300GwaliorTemple.jpg)|
 202612282300|BoholHills|Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images)|Hügel aus Schokolade|![](/de-DE/2026/12/202612282300BoholHills.jpg)|
+202612292300|CastleCalascio|Burg Rocca Calascio, Abruzzen, Italien (© Robert Harding/Adobe Stock)|Eine Festung im Himmel|![](/de-DE/2026/12/202612292300CastleCalascio.jpg)|
