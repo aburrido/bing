@@ -30,3 +30,4 @@
 202612280800|Nymphaeaceae|Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)|Info|![](/en-AU/2026/12/202612280800Nymphaeaceae.jpg)|
 202612290800|BoholHills|Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)|Info|![](/en-AU/2026/12/202612290800BoholHills.jpg)|
 202612300800|CastleCalascio|Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)|Info|![](/en-AU/2026/12/202612300800CastleCalascio.jpg)|
+202612310800|LondonNYE|Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)|Info|![](/en-AU/2026/12/202612310800LondonNYE.jpg)|
