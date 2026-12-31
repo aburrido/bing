@@ -30,3 +30,4 @@
 202612280000|GwaliorTemple|Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)|Carved in sandstone|![](/en-GB/2026/12/202612280000GwaliorTemple.jpg)|
 202612290000|BoholHills|Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)|A taste of the Chocolate Hills|![](/en-GB/2026/12/202612290000BoholHills.jpg)|
 202612300000|CastleCalascio|Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)|A fortress in the sky|![](/en-GB/2026/12/202612300000CastleCalascio.jpg)|
+202612310000|LondonNYE|Big Ben at midnight on New Year's Eve, London (© oversnap/Getty Images)|Goodbye 2026!|![](/en-GB/2026/12/202612310000LondonNYE.jpg)|
