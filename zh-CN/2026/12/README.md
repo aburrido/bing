@@ -31,3 +31,4 @@
 202612281600|BoholHills|巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)|初尝巧克力山|![](/zh-CN/2026/12/202612281600BoholHills.jpg)|
 202612291600|CastleCalascio|卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)|云端堡垒|![](/zh-CN/2026/12/202612291600CastleCalascio.jpg)|
 202612301600|LondonNYE|跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)|再见，2026！|![](/zh-CN/2026/12/202612301600LondonNYE.jpg)|
+202612311600|TreeLions|在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)|新年小憩|![](/zh-CN/2026/12/202612311600TreeLions.jpg)|

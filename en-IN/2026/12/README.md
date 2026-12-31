@@ -31,3 +31,4 @@
 202612281830|BoholHills|Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)|A taste of the Chocolate Hills|![](/en-IN/2026/12/202612281830BoholHills.jpg)|
 202612291830|CastleCalascio|Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)|A fortress in the sky|![](/en-IN/2026/12/202612291830CastleCalascio.jpg)|
 202612301830|LondonNYE|Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)|Goodbye 2026!|![](/en-IN/2026/12/202612301830LondonNYE.jpg)|
+202612311830|TreeLions|Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)|New Year naps|![](/en-IN/2026/12/202612311830TreeLions.jpg)|
